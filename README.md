@@ -56,3 +56,20 @@ Exercise design and starter code from the IBM Skills Network course *"Build Smar
 **Jack Pumpuni Frimpong-Manso**
 AI/ML Engineer & Research Scientist | DAAD Scholar
 GitHub: [pumpuni07](https://github.com/pumpuni07) · Portfolio: [jackpumpunifrimpongmanso.base44.app](https://jackpumpunifrimpongmanso.base44.app)
+
+
+---
+
+## Architecture
+
+See:
+
+`docs/architecture.md`
+
+
+## Screenshots
+
+See:
+
+`assets/screenshots`
+
